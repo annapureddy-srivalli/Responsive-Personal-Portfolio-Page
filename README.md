@@ -1,2 +1,2 @@
 # Responsive-Personal-Portfolio-Page
-Which AI tool was used?  What part of the code you edited manually
+I used Loveable.dev AI tool to create this page and I changed some of the code for styling in style.css  
